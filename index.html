@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kimetsu no Yaiba — Lore Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">鬼</div>
+      <div>
+        <div class="title">Kimetsu no Yaiba — Lore Hub</div>
+        <div class="subtitle">Resumen del universo · Arcos · Personajes · Lector tipo manga</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="navbtn" data-view="dashboard">Dashboard</button>
+      <button class="navbtn" data-view="arcs">Historia (Arcos)</button>
+      <button class="navbtn" data-view="characters">Personajes</button>
+      <button class="navbtn" data-view="glossary">Glosario</button>
+      <button class="navbtn" data-view="manga">Modo Manga</button>
+      <button class="navbtn" data-view="extras">Extras</button>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="panel left">
+      <div class="searchRow">
+        <input id="globalSearch" type="search" placeholder="Buscar arco, personaje, respiración, demonio..." />
+        <select id="globalFilter">
+          <option value="all">Todo</option>
+          <option value="arcs">Arcos</option>
+          <option value="characters">Personajes</option>
+          <option value="glossary">Glosario</option>
+        </select>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi">
+          <div class="kpiLabel">Arcos</div>
+          <div class="kpiValue" id="kpiArcs">—</div>
+        </div>
+        <div class="kpi">
+          <div class="kpiLabel">Personajes</div>
+          <div class="kpiValue" id="kpiChars">—</div>
+        </div>
+        <div class="kpi">
+          <div class="kpiLabel">Facciones</div>
+          <div class="kpiValue" id="kpiFactions">—</div>
+        </div>
+      </div>
+
+      <div class="listHeader">
+        <div class="listTitle" id="listTitle">Explorar</div>
+        <div class="listHint" id="listHint">Tip: usa el buscador para filtrar rápido.</div>
+      </div>
+
+      <div id="resultList" class="resultList"></div>
+    </section>
+
+    <section class="panel right">
+      <div id="view_dashboard" class="view active"></div>
+      <div id="view_arcs" class="view"></div>
+      <div id="view_characters" class="view"></div>
+      <div id="view_glossary" class="view"></div>
+      <div id="view_manga" class="view"></div>
+      <div id="view_extras" class="view"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      Hecho para lectura y referencia. El “Modo Manga” solo muestra imágenes que tú aportes/autorices.
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

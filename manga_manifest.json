@@ -1,0 +1,12 @@
+{
+  "chapters": [
+    {
+      "id": "ch001",
+      "title": "Capítulo 1 (ejemplo)",
+      "pages": [
+        "assets/manga/ch001/001.jpg",
+        "assets/manga/ch001/002.jpg"
+      ]
+    }
+  ]
+}

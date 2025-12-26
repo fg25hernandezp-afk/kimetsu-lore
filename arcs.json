@@ -1,0 +1,83 @@
+{
+  "franchise": "Kimetsu no Yaiba",
+  "arcs": [
+    {
+      "id": "final_selection",
+      "name": "Final Selection",
+      "chapters": "1–9",
+      "summary": "Tanjiro inicia su ruta como cazador de demonios tras la tragedia familiar. Entrena, aprende fundamentos del Cuerpo de Exterminio y enfrenta su primera gran prueba de supervivencia."
+    },
+    {
+      "id": "kidnapper_bog",
+      "name": "Kidnapper's Bog",
+      "chapters": "10–13",
+      "summary": "Primeros casos reales en misión: Tanjiro se enfrenta a demonios que cazan humanos en entornos cerrados, consolidando táctica, control emocional y ejecución."
+    },
+    {
+      "id": "asakusa",
+      "name": "Asakusa",
+      "chapters": "14–19",
+      "summary": "Contacto directo con la raíz del problema: Tanjiro encuentra señales clave del origen de los demonios y entiende que su objetivo requiere estrategia, aliados y un plan de largo plazo."
+    },
+    {
+      "id": "tsuzumi_mansion",
+      "name": "Tsuzumi Mansion",
+      "chapters": "20–27",
+      "summary": "Se integran nuevos aliados y se revela la complejidad de los demonios con habilidades de manipulación espacial. El equipo aprende a operar como escuadra."
+    },
+    {
+      "id": "mount_natagumo",
+      "name": "Mount Natagumo",
+      "chapters": "28–44",
+      "summary": "Crisis de alto impacto: aparece una amenaza superior. Se establece la diferencia brutal entre niveles de poder y se activa el foco del universo: los Hashira como élite operativa."
+    },
+    {
+      "id": "rehabilitation_training",
+      "name": "Rehabilitation Training",
+      "chapters": "45–53",
+      "summary": "Recuperación, entrenamiento y upgrades técnicos. Se profesionaliza el rendimiento del equipo antes de entrar a los arcos que escalan el conflicto."
+    },
+    {
+      "id": "mugen_train",
+      "name": "Mugen Train",
+      "chapters": "54–66",
+      "summary": "Operación en tren: amenaza de alto nivel, decisiones de costo humano y una validación dura de lo que implica pelear contra la cúpula demoníaca."
+    },
+    {
+      "id": "entertainment_district",
+      "name": "Entertainment District",
+      "chapters": "67–97",
+      "summary": "Infiltración urbana y combate contra una fuerza élite. El equipo evoluciona en coordinación, resistencia y lectura táctica; se redefine el riesgo real de la organización."
+    },
+    {
+      "id": "swordsmith_village",
+      "name": "Swordsmith Village",
+      "chapters": "98–127",
+      "summary": "Arco de innovación: foco en herrería, armamento y upgrades. Se exploran límites de la regeneración demoníaca y se empujan transformaciones críticas."
+    },
+    {
+      "id": "hashira_training",
+      "name": "Hashira Training",
+      "chapters": "128–136",
+      "summary": "Entrenamiento masivo previo al cierre: estandarización de capacidades del Cuerpo. Se prepara una ofensiva final con mentalidad de guerra total."
+    },
+    {
+      "id": "infinity_castle",
+      "name": "Infinity Castle",
+      "chapters": "137–183",
+      "summary": "Batalla final, fase 1: asalto a un entorno hostil que rompe la logística normal. Combates simultáneos, enfrentamientos contra rangos máximos y sacrificios estratégicos."
+    },
+    {
+      "id": "sunrise_countdown",
+      "name": "Sunrise Countdown",
+      "chapters": "184–205",
+      "summary": "Batalla final, fase 2: cuenta regresiva hasta el amanecer. Se cierra el conflicto central con máxima presión, consecuencias y resolución del destino del elenco principal."
+    }
+  ],
+  "factions": [
+    "Demon Slayer Corps",
+    "Hashira",
+    "Demons",
+    "Twelve Kizuki"
+  ]
+}

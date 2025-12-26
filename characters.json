@@ -1,0 +1,59 @@
+{
+  "characters": [
+    {
+      "id": "tanjiro",
+      "name": "Tanjiro Kamado",
+      "role": "Protagonista / Cazador de demonios",
+      "tags": [
+        "Demon Slayer Corps",
+        "Respiración",
+        "Equipo principal"
+      ],
+      "img": ""
+    },
+    {
+      "id": "nezuko",
+      "name": "Nezuko Kamado",
+      "role": "Aliada clave",
+      "tags": [
+        "Demon",
+        "Familia",
+        "Resistencia"
+      ],
+      "img": ""
+    },
+    {
+      "id": "zenitsu",
+      "name": "Zenitsu Agatsuma",
+      "role": "Equipo principal",
+      "tags": [
+        "Respiración",
+        "Velocidad",
+        "Comedia/Drama"
+      ],
+      "img": ""
+    },
+    {
+      "id": "inosuke",
+      "name": "Inosuke Hashibira",
+      "role": "Equipo principal",
+      "tags": [
+        "Combate",
+        "Instinto",
+        "Respiración"
+      ],
+      "img": ""
+    },
+    {
+      "id": "muzan",
+      "name": "Muzan Kibutsuji",
+      "role": "Antagonista central",
+      "tags": [
+        "Demons",
+        "Origen",
+        "Final Boss"
+      ],
+      "img": ""
+    }
+  ]
+}
